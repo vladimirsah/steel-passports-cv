@@ -57,3 +57,5 @@ print(subprocess.check_output([sys.executable,'dataset/export.py','--check'],tex
 run('auto/fifth_stats.py','auto/fifth/report.txt')
 run('auto/fifth_sensitivity.py','auto/fifth/sensitivity.txt')
 print('Verified fifth series, both versions, leave-one-manufacturer-out and box sensitivity.')
+run('auto/sixth_stats.py','auto/sixth/report.txt')
+print('Verified sixth series, 23 pages, sealed outputs, repeat annotation and exclusions.')

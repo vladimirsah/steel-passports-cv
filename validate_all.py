@@ -62,3 +62,5 @@ print('Verified sixth series, 23 pages, sealed outputs, repeat annotation and ex
 run('auto/seventh_stats.py','auto/seventh/report.txt')
 run('auto/hidden_risk.py','auto/seventh/risk.txt')
 print('Verified seventh series, alignment, reference-column deletions and sample selection.')
+run('auto/review_sample.py','auto/seventh/review.txt')
+print('Verified repeat annotation on 11 pages and the effect on simulated deletions.')

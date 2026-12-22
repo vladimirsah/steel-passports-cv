@@ -1,0 +1,8 @@
+difference s4 65-18 row (1-based) 3 Y 52.9 52.8
+unchanged 5 {'B': 116, 'U': 146, 'G': 146, 'D': 146}
+difference s10 13-29 row (1-based) 6 T 601.0 681
+unchanged 6 {'B': 232, 'U': 236, 'G': 236, 'D': 236}
+unchanged 7 {'B': 103, 'U': 106, 'G': 106, 'D': 106}
+sample 11 fields 156 {'gain': 50, 'empty': 60, 'empty_diff': 2, 'rest': 46}
+median IoU 0.8980301274623407 at least 0.5 142 at least 0.75 131
+original {'deletions': 878, 'shifts': 3082, 'hidden': 665} replacement {'deletions': 878, 'shifts': 3082, 'hidden': 662}

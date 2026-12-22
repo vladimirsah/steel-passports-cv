@@ -1,0 +1,53 @@
+all 480 right wrong_visible false_hidden rejected_visible rejected_hidden risk coverage
+page 410 4 0 36 30 0.97 86.25
+crop 360 3 0 87 30 0.83 75.62
+optical 394 3 0 53 30 0.76 82.71
+base 445 5 3 0 27 1.77 94.38
+order 445 5 3 0 27 1.77 94.38
+agree 355 0 0 95 30 0.0 73.96
+both 355 0 0 95 30 0.0 73.96
+quorum 422 0 0 28 30 0.0 87.92
+conditional 431 4 0 15 30 0.92 90.62
+clean 120 right wrong_visible false_hidden rejected_visible rejected_hidden risk coverage
+page 120 0 0 0 0 0.0 100.0
+crop 120 0 0 0 0 0.0 100.0
+optical 120 0 0 0 0 0.0 100.0
+base 120 0 0 0 0 0.0 100.0
+order 120 0 0 0 0 0.0 100.0
+agree 120 0 0 0 0 0.0 100.0
+both 120 0 0 0 0 0.0 100.0
+quorum 120 0 0 0 0 0.0 100.0
+conditional 120 0 0 0 0 0.0 100.0
+blur 120 right wrong_visible false_hidden rejected_visible rejected_hidden risk coverage
+page 110 2 0 8 0 1.79 93.33
+crop 59 3 0 58 0 4.84 51.67
+optical 109 3 0 8 0 2.68 93.33
+base 120 0 0 0 0 0.0 100.0
+order 120 0 0 0 0 0.0 100.0
+agree 59 0 0 61 0 0.0 49.17
+both 59 0 0 61 0 0.0 49.17
+quorum 111 0 0 9 0 0.0 92.5
+conditional 120 0 0 0 0 0.0 100.0
+mask 120 right wrong_visible false_hidden rejected_visible rejected_hidden risk coverage
+page 90 0 0 0 30 0.0 75.0
+crop 90 0 0 0 30 0.0 75.0
+optical 90 0 0 0 30 0.0 75.0
+base 86 4 3 0 27 7.53 77.5
+order 86 4 3 0 27 7.53 77.5
+agree 86 0 0 4 30 0.0 71.67
+both 86 0 0 4 30 0.0 71.67
+quorum 86 0 0 4 30 0.0 71.67
+conditional 86 4 0 0 30 4.44 75.0
+stamp 120 right wrong_visible false_hidden rejected_visible rejected_hidden risk coverage
+page 90 2 0 28 0 2.17 76.67
+crop 91 0 0 29 0 0.0 75.83
+optical 75 0 0 45 0 0.0 62.5
+base 119 1 0 0 0 0.83 100.0
+order 119 1 0 0 0 0.83 100.0
+agree 90 0 0 30 0 0.0 75.0
+both 90 0 0 30 0 0.0 75.0
+quorum 105 0 0 15 0 0.0 87.5
+conditional 105 0 0 15 0 0.0 87.5
+wall 5.48911620801664
+pageSeconds 0.09705197811126709
+cropSeconds 0.21400493383407593

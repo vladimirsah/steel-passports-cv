@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+*.aux
+*.out
+*.log
+build/
+.cvread
+.venv/
+vision-original/
+raw-original/
+
+series2/reader
+external/reader

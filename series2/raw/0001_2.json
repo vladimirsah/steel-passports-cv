@@ -1,0 +1,16 @@
+{
+  "model": "qwen3-vl:2b",
+  "created_at": "2026-12-22T10:20:55.754438Z",
+  "response": "[[337, 334], [452, 599], [493, 683], [421, 573], [363, 403], [367, 566]]",
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4960406792,
+  "load_duration": 1371333,
+  "prompt_eval_count": 1152,
+  "prompt_eval_cached_count": 4,
+  "prompt_eval_duration": 3905428000,
+  "eval_count": 61,
+  "eval_duration": 834159000,
+  "prompt": "Transcribe six rows in order. Return only a array of six pairs [[Rp1,Rm1],[Rp2,Rm2],...,[Rp6,Rm6]], excluding sample numbers. Use 0 for each covered or unreadable cell. Never guess.",
+  "wall": 4.961539249983616
+}

@@ -1,0 +1,7 @@
+page right wrong missed false_fill joint 128 0 3 0 128
+crop right wrong missed false_fill joint 121 1 9 0 121
+soft right wrong missed false_fill joint 130 0 1 0 130
+strict right wrong missed false_fill joint 118 0 13 0 118
+text 104 104
+units 50 50
+abstain 0 0

@@ -1,0 +1,68 @@
+all 3840 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 3297 27 0 276 240 0.812 86.56
+crop 2894 22 0 684 240 0.754 75.94
+order 3294 24 0 282 240 0.723 86.41
+strict 2772 3 0 825 240 0.108 72.27
+loose 3399 24 0 177 240 0.701 89.14
+adapt 3177 17 0 406 240 0.532 83.18
+full 3176 16 0 408 240 0.501 83.12
+clean 960 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 960 0 0 0 0 0.0 100.0
+crop 960 0 0 0 0 0.0 100.0
+order 960 0 0 0 0 0.0 100.0
+strict 960 0 0 0 0 0.0 100.0
+loose 960 0 0 0 0 0.0 100.0
+adapt 960 0 0 0 0 0.0 100.0
+full 960 0 0 0 0 0.0 100.0
+blur 960 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 883 15 0 62 0 1.67 93.54
+crop 471 18 0 471 0 3.681 50.94
+order 882 14 0 64 0 1.562 93.33
+strict 466 1 0 493 0 0.214 48.65
+loose 871 15 0 74 0 1.693 92.29
+adapt 871 15 0 74 0 1.693 92.29
+full 870 14 0 76 0 1.584 92.08
+mask 960 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 720 0 0 0 240 0.0 75.0
+crop 720 0 0 0 240 0.0 75.0
+order 720 0 0 0 240 0.0 75.0
+strict 720 0 0 0 240 0.0 75.0
+loose 720 0 0 0 240 0.0 75.0
+adapt 720 0 0 0 240 0.0 75.0
+full 720 0 0 0 240 0.0 75.0
+stamp 960 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 734 12 0 214 0 1.609 77.71
+crop 743 4 0 213 0 0.535 77.81
+order 732 10 0 218 0 1.348 77.29
+strict 626 2 0 332 0 0.318 65.42
+loose 848 9 0 103 0 1.05 89.27
+adapt 626 2 0 332 0 0.318 65.42
+full 626 2 0 332 0 0.318 65.42
+Arial 1920 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 1709 6 0 85 120 0.35 89.32
+crop 1671 3 0 126 120 0.179 87.19
+order 1709 6 0 85 120 0.35 89.32
+strict 1610 2 0 188 120 0.124 83.96
+loose 1767 4 0 29 120 0.226 92.24
+adapt 1668 2 0 130 120 0.12 86.98
+full 1668 2 0 130 120 0.12 86.98
+Times 1920 correct wrong hidden_answer missed hidden_reject risk% coverage%
+page 1588 21 0 191 120 1.305 83.8
+crop 1223 19 0 558 120 1.53 64.69
+order 1585 18 0 197 120 1.123 83.49
+strict 1162 1 0 637 120 0.086 60.57
+loose 1632 20 0 148 120 1.211 86.04
+adapt 1509 15 0 276 120 0.984 79.38
+full 1508 14 0 278 120 0.92 79.27
+page 0 [0. 0.]
+page 0 [0. 0.]
+strict -24 [-34. -15.]
+strict -525 [-603.025 -448.   ]
+full -11 [-18.  -5.]
+full -121 [-145.  -98.]
+pageSeconds 0.09850549697875977
+cropSeconds 0.21533048152923584
+clean flags 0
+blur flags 0
+mask flags 240
+stamp flags 480

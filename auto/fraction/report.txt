@@ -1,0 +1,34 @@
+group version refs output J50 J75 X75 X90 scalar exact wrong joint blank_filled exact_with_separator
+old v6 464 456 450 427 445 441 385 364 7 364 0 12
+old v7 464 456 450 427 445 441 385 364 7 364 0 12
+paired v6 34 34 34 25 34 34 0 0 0 0 0 0
+paired v7 34 34 34 25 34 34 0 0 0 0 0 0
+prior_decimal v6 12 12 12 12 12 12 12 12 0 12 0 12
+prior_decimal v7 12 12 12 12 12 12 12 12 0 12 0 12
+new v6 94 78 70 62 73 64 92 69 4 68 0 48
+new v7 94 92 86 82 85 76 92 85 2 84 0 64
+decimal v6 64 50 48 41 49 40 64 48 2 48 0 48
+decimal v7 64 64 64 61 61 52 64 64 0 64 0 64
+other v6 30 28 22 21 24 24 28 21 2 20 0 0
+other v7 30 28 22 21 24 24 28 21 2 20 0 0
+7002 [4, 2, 2, 0, 2, 2, 4, 2, 0, 2, 0, 2] [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 0, 4]
+7103 [4, 2, 2, 0, 2, 2, 4, 2, 0, 2, 0, 2] [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 0, 4]
+7201 [4, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0] [4, 4, 4, 2, 2, 0, 4, 4, 0, 4, 0, 4]
+1500 [4, 2, 0, 0, 2, 0, 4, 0, 2, 0, 0, 0] [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 0, 4]
+7400 [6, 2, 2, 0, 2, 2, 6, 2, 0, 2, 0, 2] [6, 6, 6, 6, 6, 6, 6, 6, 0, 6, 0, 6]
+positive, six rows, median rows, T left, median gap% 111 2 2.0 57 7.91
+114 [['551.27', '618.69'], ['551.08', None]]
+de 1 nonzero, exact strings, wrong, absent 59 58 0 1
+de 2 nonzero, exact strings, wrong, absent 59 59 0 0
+se 1 nonzero, exact strings, wrong, absent 6 6 0 0
+se 2 nonzero, exact strings, wrong, absent 6 6 0 0
+81 [['539.9', None]]
+mill MPa 1 nonzero, exact strings, wrong, absent 2 1 0 1
+mill MPa 2 nonzero, exact strings, wrong, absent 2 2 0 0
+86 [['52.5', '71.9'], ['51.3', '68.8'], [None, '71.9'], [None, '68.8']]
+mill ksi 1 nonzero, exact strings, wrong, absent 9 7 0 2
+mill ksi 2 nonzero, exact strings, wrong, absent 9 9 0 0
+copy [[None, None]]
+copy 1 nonzero, exact strings, wrong, absent 2 0 0 2
+copy [[None, None]]
+copy 2 nonzero, exact strings, wrong, absent 2 0 0 2

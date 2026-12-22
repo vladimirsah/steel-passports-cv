@@ -1,0 +1,46 @@
+1101 text 4 4 4 []
+1102 text 2 2 2 []
+1103 text 2 2 2 []
+1105 text 4 4 4 []
+1109 text 4 4 4 [(556, 0, 556)]
+1110 units 4 4 4 []
+1112 units 6 6 6 [(661, 661, 199)]
+1114 units 4 4 4 []
+1116 units 10 10 10 []
+1117 units 10 10 10 []
+1118 units 6 6 6 []
+1120 units 10 10 10 []
+1803 text 8 8 8 []
+1804 text 2 2 2 [(455, 455, 0)]
+1807 text 4 4 4 []
+1811 text 6 6 6 []
+1812 text 4 4 4 []
+1814 text 6 6 6 [(385, 0, 385)]
+1817 text 8 8 8 []
+1832 text 4 4 4 []
+1848 text 4 4 4 []
+1871 text 4 4 4 []
+2001 text 8 8 8 [(485, 0, 485)]
+2002 text 4 4 4 [(455, 455, 0)]
+2009 text 4 4 4 [(305, 0, 0)]
+1603 text 2 2 2 [(360, 360, 0)]
+2007 text 4 4 4 []
+2010 text 8 8 8 [(355, 355, 0), (455, 0, 0), (325, 325, 0), (455, 0, 455)]
+2011 text 4 4 4 [(335, 0, 0), (345, 0, 345)]
+2012 text 4 4 4 [(328, 328, 0)]
+all 48 found docs 30 fields 154 pred 154 IoU .5/.75 154 150 median 0.925
+manual correct,wrong,missed,blank,filled 123 0 8 23 0
+auto correct,wrong,missed,blank,filled 121 1 9 23 0
+grid 23 found docs 23 fields 118 pred 118 IoU .5/.75 118 116 median 0.934
+manual correct,wrong,missed,blank,filled 93 0 2 23 0
+auto correct,wrong,missed,blank,filled 92 1 2 23 0
+part 3 found docs 3 fields 16 pred 16 IoU .5/.75 16 16 median 0.907
+manual correct,wrong,missed,blank,filled 14 0 2 0 0
+auto correct,wrong,missed,blank,filled 14 0 2 0 0
+none 4 found docs 4 fields 20 pred 20 IoU .5/.75 20 18 median 0.862
+manual correct,wrong,missed,blank,filled 16 0 4 0 0
+auto correct,wrong,missed,blank,filled 15 0 5 0 0
+empty 18 found docs 0 fields 0 pred 0 IoU .5/.75 0 0 median -
+manual correct,wrong,missed,blank,filled 0 0 0 0 0
+auto correct,wrong,missed,blank,filled 0 0 0 0 0
+both 121 only manual 7 only auto 5

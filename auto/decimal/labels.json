@@ -1,0 +1,1174 @@
+{
+  "7000": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1074,
+        2140,
+        1168,
+        2214
+      ],
+      "value": 330,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1168,
+        2140,
+        1282,
+        2214
+      ],
+      "value": 455,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1074,
+        2214,
+        1168,
+        2289
+      ],
+      "value": 330,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1168,
+        2214,
+        1282,
+        2289
+      ],
+      "value": 455,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 2,
+      "box": [
+        1074,
+        2289,
+        1168,
+        2363
+      ],
+      "value": 340,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 2,
+      "box": [
+        1168,
+        2289,
+        1282,
+        2363
+      ],
+      "value": 460,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 3,
+      "box": [
+        1074,
+        2363,
+        1168,
+        2438
+      ],
+      "value": 340,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 3,
+      "box": [
+        1168,
+        2363,
+        1282,
+        2438
+      ],
+      "value": 460,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 4,
+      "box": [
+        1074,
+        2438,
+        1168,
+        2513
+      ],
+      "value": 300,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 4,
+      "box": [
+        1168,
+        2438,
+        1282,
+        2513
+      ],
+      "value": 420,
+      "decimal": true
+    }
+  ],
+  "7001": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1115,
+        1677,
+        1228,
+        1737
+      ],
+      "value": 325,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1228,
+        1677,
+        1340,
+        1737
+      ],
+      "value": 465,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1115,
+        1737,
+        1228,
+        1811
+      ],
+      "value": 320,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1228,
+        1737,
+        1340,
+        1811
+      ],
+      "value": 460,
+      "decimal": true
+    }
+  ],
+  "7002": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        259,
+        1099,
+        343,
+        1153
+      ],
+      "value": 465,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        343,
+        1099,
+        429,
+        1153
+      ],
+      "value": 325,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        259,
+        1312,
+        343,
+        1364
+      ],
+      "value": 400,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        343,
+        1312,
+        429,
+        1364
+      ],
+      "value": 295,
+      "decimal": true
+    }
+  ],
+  "7003": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1235,
+        1150,
+        1368,
+        1181
+      ],
+      "value": 460,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1368,
+        1150,
+        1500,
+        1181
+      ],
+      "value": 370,
+      "decimal": true
+    }
+  ],
+  "7004": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        262,
+        1860,
+        451,
+        1908
+      ],
+      "value": 283,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        451,
+        1860,
+        641,
+        1908
+      ],
+      "value": 409,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        262,
+        1908,
+        451,
+        1956
+      ],
+      "value": null,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        451,
+        1908,
+        641,
+        1956
+      ],
+      "value": null,
+      "decimal": false
+    }
+  ],
+  "7102": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        950,
+        722,
+        1047,
+        769
+      ],
+      "value": 455,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1047,
+        722,
+        1142,
+        769
+      ],
+      "value": 315,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        950,
+        769,
+        1047,
+        820
+      ],
+      "value": 470,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1047,
+        769,
+        1142,
+        820
+      ],
+      "value": 315,
+      "decimal": false
+    }
+  ],
+  "7103": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1130,
+        1679,
+        1240,
+        1742
+      ],
+      "value": 315,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1240,
+        1679,
+        1350,
+        1742
+      ],
+      "value": 460,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1130,
+        1968,
+        1240,
+        2046
+      ],
+      "value": 285,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1240,
+        1968,
+        1350,
+        2046
+      ],
+      "value": 430,
+      "decimal": true
+    }
+  ],
+  "7104": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        234,
+        1404,
+        506,
+        1441
+      ],
+      "value": 315,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        506,
+        1404,
+        784,
+        1441
+      ],
+      "value": 455,
+      "decimal": false
+    }
+  ],
+  "7105": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1170,
+        1855,
+        1282,
+        1918
+      ],
+      "value": 340,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1282,
+        1855,
+        1396,
+        1918
+      ],
+      "value": 470,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1170,
+        1918,
+        1282,
+        1995
+      ],
+      "value": 325,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1282,
+        1918,
+        1396,
+        1995
+      ],
+      "value": 465,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 2,
+      "box": [
+        1170,
+        1995,
+        1282,
+        2073
+      ],
+      "value": 295,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 2,
+      "box": [
+        1282,
+        1995,
+        1396,
+        2073
+      ],
+      "value": 440,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 3,
+      "box": [
+        1170,
+        2073,
+        1282,
+        2150
+      ],
+      "value": 335,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 3,
+      "box": [
+        1282,
+        2073,
+        1396,
+        2150
+      ],
+      "value": 465,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 4,
+      "box": [
+        1170,
+        2150,
+        1282,
+        2228
+      ],
+      "value": 320,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 4,
+      "box": [
+        1282,
+        2150,
+        1396,
+        2228
+      ],
+      "value": 455,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 5,
+      "box": [
+        1170,
+        2228,
+        1282,
+        2306
+      ],
+      "value": 325,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 5,
+      "box": [
+        1282,
+        2228,
+        1396,
+        2306
+      ],
+      "value": 460,
+      "decimal": true
+    }
+  ],
+  "7106": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        468,
+        1008,
+        636,
+        1032
+      ],
+      "value": 410,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        636,
+        1008,
+        838,
+        1032
+      ],
+      "value": 280,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        468,
+        1032,
+        636,
+        1056
+      ],
+      "value": 415,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        636,
+        1032,
+        838,
+        1056
+      ],
+      "value": 300,
+      "decimal": false
+    }
+  ],
+  "7201": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        186,
+        1197,
+        262,
+        1229
+      ],
+      "value": 316,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        262,
+        1197,
+        338,
+        1229
+      ],
+      "value": 449,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        186,
+        1229,
+        262,
+        1259
+      ],
+      "value": 320,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        262,
+        1229,
+        338,
+        1259
+      ],
+      "value": 458,
+      "decimal": true
+    }
+  ],
+  "7202": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        450,
+        1073,
+        629,
+        1099
+      ],
+      "value": 475,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        629,
+        1073,
+        844,
+        1099
+      ],
+      "value": 335,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        450,
+        1099,
+        629,
+        1125
+      ],
+      "value": 470,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        629,
+        1099,
+        844,
+        1125
+      ],
+      "value": 335,
+      "decimal": false
+    }
+  ],
+  "7204": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        602,
+        810,
+        805,
+        830
+      ],
+      "value": 435,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        805,
+        810,
+        1015,
+        830
+      ],
+      "value": 310,
+      "decimal": false
+    }
+  ],
+  "7205": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        747,
+        1016,
+        944,
+        1034
+      ],
+      "value": 415,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        944,
+        1016,
+        1153,
+        1034
+      ],
+      "value": 320,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        747,
+        1034,
+        944,
+        1052
+      ],
+      "value": 415,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        944,
+        1034,
+        1153,
+        1052
+      ],
+      "value": 320,
+      "decimal": false
+    },
+    {
+      "role": "T",
+      "row": 2,
+      "box": [
+        747,
+        1052,
+        944,
+        1070
+      ],
+      "value": 450,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 2,
+      "box": [
+        944,
+        1052,
+        1153,
+        1070
+      ],
+      "value": 325,
+      "decimal": false
+    }
+  ],
+  "7300": [],
+  "7301": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        943,
+        915,
+        1022,
+        947
+      ],
+      "value": 435,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1022,
+        915,
+        1102,
+        947
+      ],
+      "value": 298,
+      "decimal": true
+    }
+  ],
+  "7302": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        204,
+        1627,
+        364,
+        1671
+      ],
+      "value": 495,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        526,
+        1627,
+        691,
+        1671
+      ],
+      "value": 395,
+      "decimal": false
+    }
+  ],
+  "7303": [],
+  "7304": [
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        214,
+        1612,
+        374,
+        1655
+      ],
+      "value": 465,
+      "decimal": false
+    },
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        536,
+        1612,
+        698,
+        1655
+      ],
+      "value": 306,
+      "decimal": false
+    }
+  ],
+  "1500": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1190,
+        1709,
+        1308,
+        1772
+      ],
+      "value": 325,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1308,
+        1709,
+        1427,
+        1772
+      ],
+      "value": 435,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1190,
+        1772,
+        1308,
+        1851
+      ],
+      "value": 345,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1308,
+        1772,
+        1427,
+        1851
+      ],
+      "value": 470,
+      "decimal": true
+    }
+  ],
+  "2000": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1182,
+        1839,
+        1296,
+        1909
+      ],
+      "value": 315,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1296,
+        1839,
+        1412,
+        1909
+      ],
+      "value": 445,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1182,
+        1909,
+        1296,
+        1989
+      ],
+      "value": 295,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1296,
+        1909,
+        1412,
+        1989
+      ],
+      "value": 430,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 2,
+      "box": [
+        1182,
+        1989,
+        1296,
+        2069
+      ],
+      "value": 315,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 2,
+      "box": [
+        1296,
+        1989,
+        1412,
+        2069
+      ],
+      "value": 440,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 3,
+      "box": [
+        1182,
+        2069,
+        1296,
+        2149
+      ],
+      "value": 320,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 3,
+      "box": [
+        1296,
+        2069,
+        1412,
+        2149
+      ],
+      "value": 455,
+      "decimal": true
+    }
+  ],
+  "2108": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1147,
+        1729,
+        1263,
+        1793
+      ],
+      "value": 310,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1263,
+        1729,
+        1380,
+        1793
+      ],
+      "value": 455,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1147,
+        1793,
+        1263,
+        1874
+      ],
+      "value": 335,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1263,
+        1793,
+        1380,
+        1874
+      ],
+      "value": 450,
+      "decimal": true
+    }
+  ],
+  "7400": [
+    {
+      "role": "Y",
+      "row": 0,
+      "box": [
+        1132,
+        1728,
+        1241,
+        1790
+      ],
+      "value": 275,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 0,
+      "box": [
+        1241,
+        1728,
+        1352,
+        1790
+      ],
+      "value": 440,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 1,
+      "box": [
+        1132,
+        2022,
+        1241,
+        2100
+      ],
+      "value": 275,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 1,
+      "box": [
+        1241,
+        2022,
+        1352,
+        2100
+      ],
+      "value": 440,
+      "decimal": true
+    },
+    {
+      "role": "Y",
+      "row": 2,
+      "box": [
+        1132,
+        2100,
+        1241,
+        2178
+      ],
+      "value": 275,
+      "decimal": true
+    },
+    {
+      "role": "T",
+      "row": 2,
+      "box": [
+        1241,
+        2100,
+        1352,
+        2178
+      ],
+      "value": 435,
+      "decimal": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+v5 . refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v5 , refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v5 / refs output J50 J75 X75 exact wrong 192 40 40 40 40 0 0
+v6 . refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v6 , refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v6 / refs output J50 J75 X75 exact wrong 192 40 40 40 40 0 0
+v5_tight . refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v5_tight , refs output J50 J75 X75 exact wrong 192 0 0 0 0 0 0
+v5_tight / refs output J50 J75 X75 exact wrong 192 192 192 192 192 0 0
+v6_tight . refs output J50 J75 X75 exact wrong 192 192 192 192 192 192 0
+v6_tight , refs output J50 J75 X75 exact wrong 192 192 192 192 192 192 0
+v6_tight / refs output J50 J75 X75 exact wrong 192 192 192 192 192 0 0

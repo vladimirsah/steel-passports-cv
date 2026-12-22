@@ -1,0 +1,6 @@
+mode exact wrong abstain joint
+page 58 1 9 58
+crop 49 3 16 49
+soft 56 0 12 56
+strict 47 0 21 47
+pair 34 0 0 27

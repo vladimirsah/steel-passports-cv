@@ -6,6 +6,14 @@
 
 В паспорте одной плавке могут соответствовать несколько образцов. Пропущенное измерение сдвигает оставшиеся числа, при этом номер плавки иногда совпадает с ожидаемым. В эксперименте для каждого ответа сопоставляются его число, адрес назначения и координаты исходной надписи.
 
+## Автоматическая сборка статьи
+
+[![Сборка статьи](https://github.com/vladimirsah/steel-passports-cv/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/vladimirsah/steel-passports-cv/actions/workflows/build.yml)
+
+При отправке изменений и создании запроса на слияние GitHub Actions проверяет шрифты Times New Roman и Courier New и собирает статью на Windows с помощью Tectonic 0.17.0. В разделе **Actions → Build** откройте успешный запуск и скачайте **article.pdf** из раздела **Artifacts**. Для ручного запуска выберите **Run workflow**.
+
+Сборка не меняет [опубликованный PDF](paper/article.pdf) в репозитории.
+
 ## Воспроизведение
 
 Для сборки статьи из корня репозитория нужен Tectonic. Класс и иллюстрации включены. В проекте использован [оригинальный класс кафедры](https://github.com/sadekovlar/misis-article-latex/tree/7b16e2c99fc8e0eab64be02f10fd2077c956dc6f). Лицензия шаблона приведена в LICENSE.

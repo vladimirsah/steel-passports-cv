@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><title>Сверка измерений</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.44 system-ui;color:#122b41;background:#edf2f6}
+header,aside{background:white;padding:16px}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ccc}
+main{display:grid;grid-template-columns:320px 1fr;height:calc(100vh - 75px)}
+aside,section{overflow:auto}button,select,input{font:inherit;border:1px solid #8094a4;border-radius:6px;padding:7px}
+button{color:white;background:#155978;cursor:pointer}button:disabled{opacity:.45}input{width:125px}
+canvas{cursor:crosshair;touch-action:none}h2{font-size:19px;margin:0}li{margin:4px}small{color:#45576a}
+</style>
+<header><strong>Сверка измерений</strong><select id="page"></select> Масштаб <input id="zoom" type="range" min="25" max="200" value="65" step="5"><span id="pct"></span><button id="save">Скачать JSON</button><small id="status"></small></header>
+<main><aside>
+<h2 id="task"></h2>
+<p>Выделите прямоугольник вокруг ячейки, введите значение и нажмите Enter. Сначала предел текучести Y, затем временное сопротивление T той же строки.</p>
+<input id="value" autocomplete="off" placeholder="Число"> <button id="apply">Записать</button>
+<p><button id="undo">Отменить последнее</button></p>
+<details open><summary>Правила</summary>
+<p>Выберите первый блок испытаний основного металла сверху вниз. До десяти первых пар. Закончите перед итогом, числом партий, новым заголовком или концом таблицы. Не включайте нормативы, сводки и швы.</p>
+<p>Берите первые напечатанные единицы без пересчёта. Вводите число без разделителей тысяч. Дробную часть отделяйте точкой или запятой. Для нечитаемой цифры поставьте знак вопроса вместо всего числа. Без линий используйте середины промежутков между строками.</p>
+<p>Данные хранятся в этой вкладке. Скачайте разметку перед закрытием. Внешним сервисам ничего не передаётся.</p></details>
+<ol id="items"></ol></aside><section id="view"><canvas id="scan"></canvas></section></main>
+<script>
+const el=id=>document.getElementById(id), c=el('scan'),ctx=c.getContext('2d'),img=new Image()
+const data={},sel=el('page')
+for(let i=1;i<=11;i++){const k='s'+i;data[k]=[];sel.add(new Option('Лист '+i+' / 11',k))}
+let start=null,box=null
+const current=()=>data[sel.value]
+function draw(){
+ const fields=current(),n=fields.length
+ ctx.drawImage(img,0,0)
+ for(let f of [...fields,{box}]){
+  if(!f.box)continue
+  let [x,y,r,b]=f.box
+  ctx.lineWidth=3;ctx.strokeStyle=f.role?'#008976':'#db4630';ctx.strokeRect(x,y,r-x,b-y)
+ }
+ el('task').textContent=n>=20?'Десять пар записано':'Строка '+(1+(n>>1))+' · '+(n%2?'T':'Y')
+ el('items').replaceChildren()
+ for(const f of fields){let li=document.createElement('li');li.textContent=(f.row+1)+' · '+f.role+' = '+(f.value??'?');el('items').append(li)}
+ el('apply').disabled=!box||n>=20
+ el('status').textContent='Листов с парами • '+Object.values(data).filter(a=>a.length&&a.length%2===0).length+' / 11'
+}
+function scale(){c.style.width=c.width*el('zoom').value/100+'px';el('pct').textContent=el('zoom').value+'%'}
+el('zoom').oninput=scale
+img.onload=()=>{c.width=img.width;c.height=img.height;scale();draw();el('view').scrollTo(0,0)}
+sel.onchange=()=>{box=start=null;el('value').value='';img.src=sel.value+'.png'}
+sel.onchange()
+function point(e){let r=c.getBoundingClientRect();return [Math.max(0,Math.min(c.width,Math.round((e.clientX-r.left)*c.width/r.width))),Math.max(0,Math.min(c.height,Math.round((e.clientY-r.top)*c.height/r.height)))]}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);start=point(e);box=null}
+c.onpointermove=e=>{if(!start)return;let [x,y]=start,[r,b]=point(e);box=[Math.min(x,r),Math.min(y,b),Math.max(x,r),Math.max(y,b)];draw()}
+c.onpointerup=e=>{c.onpointermove(e);start=null;el('value').focus()}
+el('apply').onclick=()=>{
+ let n=current().length,v=el('value').value.trim().replace(',','.')
+ if(!box||box[0]>=box[2]||box[1]>=box[3]||n>=20)return
+ if(v!=='?'&&(!Number.isFinite(+v)||+v<=0))return alert('Введите число или знак вопроса')
+ current().push({role:n%2?'T':'Y',row:n>>1,value:v==='?'?null:+v,box});box=null;el('value').value='';draw()
+}
+el('value').onkeydown=e=>{if(e.key==='Enter')el('apply').click()}
+el('undo').onclick=()=>{if(!box)current().pop();box=null;draw()}
+el('save').onclick=()=>{
+ if(Object.values(data).some(a=>!a.length||a.length%2)&&!confirm('Есть незаконченные листы. Скачать промежуточную копию?'))return
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='review.json';a.click()
+}
+</script></html>

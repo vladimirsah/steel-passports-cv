@@ -1,0 +1,72 @@
+fifth Al Ghurair Iron & Steel {'deletions': 158, 'shifts': 654, 'hidden': 492, 'pages': 10, 'at_risk': 10}
+fifth Jiangsu Yonggang {'deletions': 10, 'shifts': 20, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+fifth Maharashtra Seamless {'deletions': 10, 'shifts': 4, 'hidden': 0, 'pages': 3, 'at_risk': 0}
+fifth Nexteel {'deletions': 60, 'shifts': 150, 'hidden': 0, 'pages': 5, 'at_risk': 0}
+fifth POSCO {'deletions': 24, 'shifts': 60, 'hidden': 6, 'pages': 2, 'at_risk': 1}
+fifth Tension Steel {'deletions': 12, 'shifts': 20, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+fifth Weifang Special Steel {'deletions': 4, 'shifts': 2, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+fifth total {'deletions': 278, 'shifts': 910, 'pages': 24, 'hidden': 498, 'at_risk': 11} hidden_pct 54.73
+sixth Emirates Steel {'deletions': 136, 'shifts': 596, 'hidden': 16, 'pages': 7, 'at_risk': 2}
+sixth Hamriyah Steel {'deletions': 40, 'shifts': 80, 'hidden': 4, 'pages': 4, 'at_risk': 1}
+sixth Yazıcı {'deletions': 200, 'shifts': 900, 'hidden': 20, 'pages': 10, 'at_risk': 3}
+sixth Yücel Boru {'deletions': 40, 'shifts': 180, 'hidden': 127, 'pages': 2, 'at_risk': 2}
+sixth total {'deletions': 416, 'shifts': 1756, 'hidden': 167, 'pages': 23, 'at_risk': 8} hidden_pct 9.51
+seventh Altos Hornos de México {'deletions': 8, 'shifts': 12, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh Atlantic Steel {'deletions': 4, 'shifts': 0, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Big River Steel {'deletions': 4, 'shifts': 2, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh Gerdau {'deletions': 8, 'shifts': 0, 'hidden': 0, 'pages': 4, 'at_risk': 0}
+seventh Gregory Highway Products {'deletions': 66, 'shifts': 118, 'hidden': 0, 'pages': 9, 'at_risk': 0}
+seventh Hoa Phat {'deletions': 10, 'shifts': 0, 'hidden': 0, 'pages': 5, 'at_risk': 0}
+seventh Middle East Tube {'deletions': 20, 'shifts': 90, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh NatSteelVina {'deletions': 16, 'shifts': 32, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Rautaruukki {'deletions': 20, 'shifts': 90, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh Structural Metals {'deletions': 26, 'shifts': 72, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Tubería Nacional {'deletions': 2, 'shifts': 0, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh total {'deletions': 184, 'pages': 29, 'shifts': 416} hidden_pct 0.0
+total {'deletions': 878, 'shifts': 3082, 'pages': 76, 'hidden': 665, 'at_risk': 19}
+omit Al Ghurair Iron & Steel 7.13
+omit Jiangsu Yonggang 21.72
+omit Maharashtra Seamless 21.6
+omit Nexteel 22.68
+omit POSCO 21.81
+omit Tension Steel 21.72
+omit Weifang Special Steel 21.59
+omit Emirates Steel 26.11
+omit Hamriyah Steel 22.02
+omit Yazıcı 29.56
+omit Yücel Boru 18.54
+omit Altos Hornos de México 21.66
+omit Atlantic Steel 21.58
+omit Big River Steel 21.59
+omit Gerdau 21.58
+omit Gregory Highway Products 22.44
+omit Hoa Phat 21.58
+omit Middle East Tube 22.23
+omit NatSteelVina 21.8
+omit Rautaruukki 22.23
+omit Structural Metals 22.09
+omit Tubería Nacional 21.58
+fifth Al Ghurair Iron & Steel {'deletions': 158, 'shifts': 654, 'hidden': 492, 'pages': 10, 'at_risk': 10}
+fifth Jiangsu Yonggang {'deletions': 10, 'shifts': 20, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+fifth Maharashtra Seamless {'deletions': 10, 'shifts': 4, 'hidden': 0, 'pages': 3, 'at_risk': 0}
+fifth Nexteel {'deletions': 60, 'shifts': 150, 'hidden': 0, 'pages': 5, 'at_risk': 0}
+fifth POSCO {'deletions': 24, 'shifts': 60, 'hidden': 6, 'pages': 2, 'at_risk': 1}
+fifth Tension Steel {'deletions': 12, 'shifts': 20, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+fifth Weifang Special Steel {'deletions': 4, 'shifts': 2, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+fifth total {'deletions': 278, 'shifts': 910, 'pages': 24, 'hidden': 498, 'at_risk': 11} hidden_pct 54.73
+sixth Emirates Steel {'deletions': 116, 'shifts': 506, 'hidden': 16, 'pages': 6, 'at_risk': 2}
+sixth Hamriyah Steel {'deletions': 40, 'shifts': 80, 'hidden': 4, 'pages': 4, 'at_risk': 1}
+sixth Yazıcı {'deletions': 200, 'shifts': 900, 'hidden': 20, 'pages': 10, 'at_risk': 3}
+sixth total {'deletions': 356, 'shifts': 1486, 'hidden': 40, 'pages': 20, 'at_risk': 6} hidden_pct 2.69
+seventh Atlantic Steel {'deletions': 4, 'shifts': 0, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Big River Steel {'deletions': 4, 'shifts': 2, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh Gerdau {'deletions': 8, 'shifts': 0, 'hidden': 0, 'pages': 4, 'at_risk': 0}
+seventh Gregory Highway Products {'deletions': 66, 'shifts': 118, 'hidden': 0, 'pages': 9, 'at_risk': 0}
+seventh Hoa Phat {'deletions': 10, 'shifts': 0, 'hidden': 0, 'pages': 5, 'at_risk': 0}
+seventh NatSteelVina {'deletions': 16, 'shifts': 32, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Rautaruukki {'deletions': 20, 'shifts': 90, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh Structural Metals {'deletions': 26, 'shifts': 72, 'hidden': 0, 'pages': 2, 'at_risk': 0}
+seventh Tubería Nacional {'deletions': 2, 'shifts': 0, 'hidden': 0, 'pages': 1, 'at_risk': 0}
+seventh total {'deletions': 156, 'pages': 27, 'shifts': 314} hidden_pct 0.0
+strict {'deletions': 790, 'shifts': 2710, 'pages': 71, 'hidden': 538, 'at_risk': 17}
+strict without largest contributor {'deletions': 632, 'shifts': 2056, 'pages': 61, 'hidden': 46, 'at_risk': 7}

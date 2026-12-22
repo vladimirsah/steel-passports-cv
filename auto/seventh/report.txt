@@ -1,0 +1,149 @@
+columns N A ok S H E digit both out blank
+paired series from to pages plants gains losses delta_pp min_pp max_pp
+series 5 B 278 193 116 30 20 0 13 5 29 11 macro 23.918
+series 5 U 278 193 146 0 0 0 18 0 29 11 macro 26.926
+series 5 G 278 193 146 0 0 0 18 0 29 11 macro 26.926
+series 5 D 278 193 146 0 0 0 18 0 29 11 macro 26.926
+paired 5 B U 24 7 6 0 10.791 1.667 12.844
+changes [('2-169', 'Nexteel', 2), ('95-102', 'Al Ghurair Iron & Steel', 3), ('95-103', 'Al Ghurair Iron & Steel', 14), ('95-106', 'Al Ghurair Iron & Steel', 1), ('95-107', 'Al Ghurair Iron & Steel', 5), ('95-108', 'Al Ghurair Iron & Steel', 5)]
+omit Al Ghurair Iron & Steel 1.667
+omit Jiangsu Yonggang 11.194
+omit Maharashtra Seamless 11.194
+omit Nexteel 12.844
+omit POSCO 11.811
+omit Tension Steel 11.278
+omit Weifang Special Steel 10.949
+paired 5 D U 24 7 0 0 0.000 0.000 0.000
+changes []
+omit Al Ghurair Iron & Steel 0.000
+omit Jiangsu Yonggang 0.000
+omit Maharashtra Seamless 0.000
+omit Nexteel 0.000
+omit POSCO 0.000
+omit Tension Steel 0.000
+omit Weifang Special Steel 0.000
+series 6 B 416 385 232 4 0 0 0 0 149 8 macro 46.5
+series 6 U 416 385 236 0 0 0 0 0 149 8 macro 49.0
+series 6 G 416 385 236 0 0 0 0 0 149 8 macro 49.0
+series 6 D 416 385 236 0 0 0 0 0 149 8 macro 49.0
+paired 6 B U 23 4 1 0 0.962 0.000 1.852
+changes [('13-37', 'Hamriyah Steel', 4)]
+omit Emirates Steel 1.429
+omit Hamriyah Steel 0.000
+omit Yazıcı 1.852
+omit Yücel Boru 1.064
+paired 6 D U 23 4 0 0 0.000 0.000 0.000
+changes []
+omit Emirates Steel 0.000
+omit Hamriyah Steel 0.000
+omit Yazıcı 0.000
+omit Yücel Boru 0.000
+plant Altos Hornos de México B 8 0 0 0 0 0 0 0 0 1
+plant Atlantic Steel B 4 2 2 0 0 0 0 0 0 1
+plant Big River Steel B 4 4 4 0 0 0 0 0 0 0
+plant Gerdau B 8 0 0 0 0 0 0 0 0 4
+plant Gregory Highway Products B 66 65 64 1 0 0 0 0 0 0
+plant Hoa Phat B 10 0 0 0 0 0 0 0 0 5
+plant Middle East Tube B 20 0 0 0 0 0 0 0 0 1
+plant NatSteelVina B 16 14 14 0 0 0 0 0 0 0
+plant Rautaruukki B 20 0 0 0 0 0 0 0 0 1
+plant Structural Metals B 26 25 19 2 0 0 4 0 0 0
+plant Tubería Nacional B 2 0 0 0 0 0 0 0 0 1
+series 7 B 184 110 103 3 0 0 4 0 0 14 macro 37.05
+plant Altos Hornos de México U 8 0 0 0 0 0 0 0 0 1
+plant Atlantic Steel U 4 2 2 0 0 0 0 0 0 1
+plant Big River Steel U 4 4 4 0 0 0 0 0 0 0
+plant Gerdau U 8 0 0 0 0 0 0 0 0 4
+plant Gregory Highway Products U 66 65 65 0 0 0 0 0 0 0
+plant Hoa Phat U 10 0 0 0 0 0 0 0 0 5
+plant Middle East Tube U 20 0 0 0 0 0 0 0 0 1
+plant NatSteelVina U 16 14 14 0 0 0 0 0 0 0
+plant Rautaruukki U 20 0 0 0 0 0 0 0 0 1
+plant Structural Metals U 26 25 21 0 0 0 4 0 0 0
+plant Tubería Nacional U 2 0 0 0 0 0 0 0 0 1
+series 7 U 184 110 106 0 0 0 4 0 0 14 macro 37.887
+plant Altos Hornos de México G 8 0 0 0 0 0 0 0 0 1
+plant Atlantic Steel G 4 2 2 0 0 0 0 0 0 1
+plant Big River Steel G 4 4 4 0 0 0 0 0 0 0
+plant Gerdau G 8 0 0 0 0 0 0 0 0 4
+plant Gregory Highway Products G 66 65 65 0 0 0 0 0 0 0
+plant Hoa Phat G 10 0 0 0 0 0 0 0 0 5
+plant Middle East Tube G 20 0 0 0 0 0 0 0 0 1
+plant NatSteelVina G 16 14 14 0 0 0 0 0 0 0
+plant Rautaruukki G 20 0 0 0 0 0 0 0 0 1
+plant Structural Metals G 26 25 21 0 0 0 4 0 0 0
+plant Tubería Nacional G 2 0 0 0 0 0 0 0 0 1
+series 7 G 184 110 106 0 0 0 4 0 0 14 macro 37.887
+plant Altos Hornos de México D 8 0 0 0 0 0 0 0 0 1
+plant Atlantic Steel D 4 2 2 0 0 0 0 0 0 1
+plant Big River Steel D 4 4 4 0 0 0 0 0 0 0
+plant Gerdau D 8 0 0 0 0 0 0 0 0 4
+plant Gregory Highway Products D 66 65 65 0 0 0 0 0 0 0
+plant Hoa Phat D 10 0 0 0 0 0 0 0 0 5
+plant Middle East Tube D 20 0 0 0 0 0 0 0 0 1
+plant NatSteelVina D 16 14 14 0 0 0 0 0 0 0
+plant Rautaruukki D 20 0 0 0 0 0 0 0 0 1
+plant Structural Metals D 26 25 21 0 0 0 4 0 0 0
+plant Tubería Nacional D 2 0 0 0 0 0 0 0 0 1
+series 7 D 184 110 106 0 0 0 4 0 0 14 macro 37.887
+paired 7 B U 29 11 2 0 1.630 0.633 1.829
+changes [('37-43', 'Structural Metals', 2), ('52-223', 'Gregory Highway Products', 1)]
+omit Altos Hornos de México 1.705
+omit Atlantic Steel 1.667
+omit Big River Steel 1.667
+omit Gerdau 1.705
+omit Gregory Highway Products 1.695
+omit Hoa Phat 1.724
+omit Middle East Tube 1.829
+omit NatSteelVina 1.786
+omit Rautaruukki 1.829
+omit Structural Metals 0.633
+omit Tubería Nacional 1.648
+paired 7 D U 29 11 0 0 0.000 0.000 0.000
+changes []
+omit Altos Hornos de México 0.000
+omit Atlantic Steel 0.000
+omit Big River Steel 0.000
+omit Gerdau 0.000
+omit Gregory Highway Products 0.000
+omit Hoa Phat 0.000
+omit Middle East Tube 0.000
+omit NatSteelVina 0.000
+omit Rautaruukki 0.000
+omit Structural Metals 0.000
+omit Tubería Nacional 0.000
+page 11-17 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 11-18 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 11-19 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 11-20 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 11-21 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 11-22 B=12 10 10 0 0 0 0 0 0 0 U=12 10 10 0 0 0 0 0 0 0 G=12 10 10 0 0 0 0 0 0 0 D=12 10 10 0 0 0 0 0 0 0 {}
+page 11-23 B=4 4 4 0 0 0 0 0 0 0 U=4 4 4 0 0 0 0 0 0 0 G=4 4 4 0 0 0 0 0 0 0 D=4 4 4 0 0 0 0 0 0 0 {}
+page 19-37 B=20 0 0 0 0 0 0 0 0 1 U=20 0 0 0 0 0 0 0 0 1 G=20 0 0 0 0 0 0 0 0 1 D=20 0 0 0 0 0 0 0 0 1 {}
+page 37-39 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 37-42 B=2 2 2 0 0 0 0 0 0 0 U=2 2 2 0 0 0 0 0 0 0 G=2 2 2 0 0 0 0 0 0 0 D=2 2 2 0 0 0 0 0 0 0 {}
+page 37-43 B=14 13 10 2 0 0 1 0 0 0 U=14 13 12 0 0 0 1 0 0 0 G=14 13 12 0 0 0 1 0 0 0 D=14 13 12 0 0 0 1 0 0 0 {}
+page 37-44 B=12 12 9 0 0 0 3 0 0 0 U=12 12 9 0 0 0 3 0 0 0 G=12 12 9 0 0 0 3 0 0 0 D=12 12 9 0 0 0 3 0 0 0 {}
+page 37-45 B=20 0 0 0 0 0 0 0 0 1 U=20 0 0 0 0 0 0 0 0 1 G=20 0 0 0 0 0 0 0 0 1 D=20 0 0 0 0 0 0 0 0 1 {}
+page 37-49 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 42-100 B=8 0 0 0 0 0 0 0 0 1 U=8 0 0 0 0 0 0 0 0 1 G=8 0 0 0 0 0 0 0 0 1 D=8 0 0 0 0 0 0 0 0 1 {}
+page 51-100 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 51-101 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 51-102 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 51-104 B=2 0 0 0 0 0 0 0 0 1 U=2 0 0 0 0 0 0 0 0 1 G=2 0 0 0 0 0 0 0 0 1 D=2 0 0 0 0 0 0 0 0 1 {}
+page 51-106 B=4 4 4 0 0 0 0 0 0 0 U=4 4 4 0 0 0 0 0 0 0 G=4 4 4 0 0 0 0 0 0 0 D=4 4 4 0 0 0 0 0 0 0 {}
+page 52-187 B=2 2 2 0 0 0 0 0 0 0 U=2 2 2 0 0 0 0 0 0 0 G=2 2 2 0 0 0 0 0 0 0 D=2 2 2 0 0 0 0 0 0 0 {}
+page 52-188 B=10 10 10 0 0 0 0 0 0 0 U=10 10 10 0 0 0 0 0 0 0 G=10 10 10 0 0 0 0 0 0 0 D=10 10 10 0 0 0 0 0 0 0 {}
+page 52-192 B=8 8 8 0 0 0 0 0 0 0 U=8 8 8 0 0 0 0 0 0 0 G=8 8 8 0 0 0 0 0 0 0 D=8 8 8 0 0 0 0 0 0 0 {}
+page 52-196 B=12 12 12 0 0 0 0 0 0 0 U=12 12 12 0 0 0 0 0 0 0 G=12 12 12 0 0 0 0 0 0 0 D=12 12 12 0 0 0 0 0 0 0 {}
+page 52-197 B=4 4 4 0 0 0 0 0 0 0 U=4 4 4 0 0 0 0 0 0 0 G=4 4 4 0 0 0 0 0 0 0 D=4 4 4 0 0 0 0 0 0 0 {}
+page 52-199 B=12 12 12 0 0 0 0 0 0 0 U=12 12 12 0 0 0 0 0 0 0 G=12 12 12 0 0 0 0 0 0 0 D=12 12 12 0 0 0 0 0 0 0 {}
+page 52-205 B=4 4 4 0 0 0 0 0 0 0 U=4 4 4 0 0 0 0 0 0 0 G=4 4 4 0 0 0 0 0 0 0 D=4 4 4 0 0 0 0 0 0 0 {}
+page 52-221 B=10 10 10 0 0 0 0 0 0 0 U=10 10 10 0 0 0 0 0 0 0 G=10 10 10 0 0 0 0 0 0 0 D=10 10 10 0 0 0 0 0 0 0 {}
+page 52-223 B=4 3 2 1 0 0 0 0 0 0 U=4 3 3 0 0 0 0 0 0 0 G=4 3 3 0 0 0 0 0 0 0 D=4 3 3 0 0 0 0 0 0 0 {}
+outside {}
+exclude_uncertain B 156 110 103 3 0 0 4 0 0 12
+exclude_uncertain U 156 110 106 0 0 0 4 0 0 12
+exclude_uncertain G 156 110 106 0 0 0 4 0 0 12
+exclude_uncertain D 156 110 106 0 0 0 4 0 0 12
+sample 11

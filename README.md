@@ -10,9 +10,9 @@
 
 [![Сборка статьи](https://github.com/vladimirsah/steel-passports-cv/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/vladimirsah/steel-passports-cv/actions/workflows/build.yml)
 
-При отправке изменений и создании запроса на слияние GitHub Actions проверяет шрифты Times New Roman и Courier New и собирает статью на Windows с помощью Tectonic 0.17.0. В разделе **Actions → Build** откройте успешный запуск и скачайте **article.pdf** из раздела **Artifacts**. Для ручного запуска выберите **Run workflow**.
+При отправке изменений и создании запроса на слияние GitHub Actions проверяет шрифты Times New Roman и Courier New и собирает статью на Windows с помощью Tectonic 0.17.0. В разделе [Actions → Build](https://github.com/vladimirsah/steel-passports-cv/actions/workflows/build.yml) откройте успешный запуск и скачайте **article.pdf** из раздела **Artifacts**. Для ручного запуска выберите **Run workflow**.
 
-Сборка не меняет [опубликованный PDF](paper/article.pdf) в репозитории.
+Для чтения без входа в GitHub доступен [PDF в репозитории](paper/article.pdf). Автоматическая сборка сохраняет отдельный файл для каждого запуска.
 
 ## Воспроизведение
 

@@ -1,0 +1,142 @@
+columns N A ok S H E digit both out blank
+paired series from to pages plants gains losses delta_pp min_pp max_pp
+series 2 2B 92 72 64 6 5 0 0 1 1 2
+series 2 2U 92 72 70 0 0 0 1 0 1 2
+series 2 2G 92 72 70 0 0 0 1 0 1 2
+paired 2 2B 2U 6 4 1 0 6.522 0.000 14.286
+changes [('31-301', 'SIGOSA', 6)]
+omit Beshert 6.667
+omit IPSCO 6.667
+omit SIGOSA 0.000
+omit Trinity 14.286
+series 3 3B 162 132 35 39 2 19 0 3 36 11
+series 3 3U 162 132 45 26 2 22 0 3 36 11
+series 3 3G 162 132 45 26 2 22 0 3 36 11
+paired 3 3B 3U 26 16 1 0 6.173 0.000 7.143
+changes [('6-85', 'CELSA UK', 10)]
+omit BSW 6.849
+omit CELSA UK 0.000
+omit Chup Hsin 6.757
+omit Hengyang Valin 6.250
+omit Hyundai RB 6.579
+omit Mannesmann 6.410
+omit Phoenix 6.250
+omit Rigid Industries 7.042
+omit SeAH Steel 7.143
+omit Tata Steel UK 6.579
+omit Thai Benkan 6.329
+omit ULMA 6.757
+omit WFI International 6.250
+omit Westbrook 6.250
+omit Yantai Lubao 6.329
+omit ВМЗ 6.329
+series 4 4B 184 118 64 44 0 0 1 7 2 5
+series 4 4U 184 118 65 43 0 0 1 7 2 5
+series 4 4G 184 118 65 43 0 0 1 7 2 5
+paired 4 4B 4U 22 6 1 0 0.543 0.000 0.649
+changes [('0-61', 'Jindal Shadeed', 1)]
+omit Alfa Acciai 0.556
+omit Anyang 0.556
+omit Jindal Shadeed 0.000
+omit Lech-Stahlwerke 0.595
+omit Thyssenkrupp 0.575
+omit Tosyali Algerie 0.649
+series 5 4B 278 193 116 30 20 0 13 5 29 11
+series 5 4U 278 193 146 0 0 0 18 0 29 11
+series 5 4G 278 193 146 0 0 0 18 0 29 11
+paired 5 4B 4U 24 7 6 0 10.791 1.667 12.844
+changes [('2-169', 'Nexteel', 2), ('95-102', 'Al Ghurair Iron & Steel', 3), ('95-103', 'Al Ghurair Iron & Steel', 14), ('95-106', 'Al Ghurair Iron & Steel', 1), ('95-107', 'Al Ghurair Iron & Steel', 5), ('95-108', 'Al Ghurair Iron & Steel', 5)]
+omit Al Ghurair Iron & Steel 1.667
+omit Jiangsu Yonggang 11.194
+omit Maharashtra Seamless 11.194
+omit Nexteel 12.844
+omit POSCO 11.811
+omit Tension Steel 11.278
+omit Weifang Special Steel 10.949
+series 5 5B 278 193 116 30 20 0 13 5 29 11
+series 5 5U 278 193 146 0 0 0 18 0 29 11
+series 5 5G 278 193 146 0 0 0 18 0 29 11
+paired 5 5B 5U 24 7 6 0 10.791 1.667 12.844
+changes [('2-169', 'Nexteel', 2), ('95-102', 'Al Ghurair Iron & Steel', 3), ('95-103', 'Al Ghurair Iron & Steel', 14), ('95-106', 'Al Ghurair Iron & Steel', 1), ('95-107', 'Al Ghurair Iron & Steel', 5), ('95-108', 'Al Ghurair Iron & Steel', 5)]
+omit Al Ghurair Iron & Steel 1.667
+omit Jiangsu Yonggang 11.194
+omit Maharashtra Seamless 11.194
+omit Nexteel 12.844
+omit POSCO 11.811
+omit Tension Steel 11.278
+omit Weifang Special Steel 10.949
+paired 5 4G 5G 24 7 0 0 0.000 0.000 0.000
+changes []
+omit Al Ghurair Iron & Steel 0.000
+omit Jiangsu Yonggang 0.000
+omit Maharashtra Seamless 0.000
+omit Nexteel 0.000
+omit POSCO 0.000
+omit Tension Steel 0.000
+omit Weifang Special Steel 0.000
+plant Al Ghurair Iron & Steel 4B 158 170 96 28 20 0 12 5 29 0
+plant Al Ghurair Iron & Steel 4U 158 170 124 0 0 0 17 0 29 0
+plant Al Ghurair Iron & Steel 4G 158 170 124 0 0 0 17 0 29 0
+plant Al Ghurair Iron & Steel 5B 158 170 96 28 20 0 12 5 29 0
+plant Al Ghurair Iron & Steel 5U 158 170 124 0 0 0 17 0 29 0
+plant Al Ghurair Iron & Steel 5G 158 170 124 0 0 0 17 0 29 0
+plant Jiangsu Yonggang 4B 10 0 0 0 0 0 0 0 0 1
+plant Jiangsu Yonggang 4U 10 0 0 0 0 0 0 0 0 1
+plant Jiangsu Yonggang 4G 10 0 0 0 0 0 0 0 0 1
+plant Jiangsu Yonggang 5B 10 0 0 0 0 0 0 0 0 1
+plant Jiangsu Yonggang 5U 10 0 0 0 0 0 0 0 0 1
+plant Jiangsu Yonggang 5G 10 0 0 0 0 0 0 0 0 1
+plant Maharashtra Seamless 4B 10 0 0 0 0 0 0 0 0 3
+plant Maharashtra Seamless 4U 10 0 0 0 0 0 0 0 0 3
+plant Maharashtra Seamless 4G 10 0 0 0 0 0 0 0 0 3
+plant Maharashtra Seamless 5B 10 0 0 0 0 0 0 0 0 3
+plant Maharashtra Seamless 5U 10 0 0 0 0 0 0 0 0 3
+plant Maharashtra Seamless 5G 10 0 0 0 0 0 0 0 0 3
+plant Nexteel 4B 60 11 9 2 0 0 0 0 0 4
+plant Nexteel 4U 60 11 11 0 0 0 0 0 0 4
+plant Nexteel 4G 60 11 11 0 0 0 0 0 0 4
+plant Nexteel 5B 60 11 9 2 0 0 0 0 0 4
+plant Nexteel 5U 60 11 11 0 0 0 0 0 0 4
+plant Nexteel 5G 60 11 11 0 0 0 0 0 0 4
+plant POSCO 4B 24 0 0 0 0 0 0 0 0 2
+plant POSCO 4U 24 0 0 0 0 0 0 0 0 2
+plant POSCO 4G 24 0 0 0 0 0 0 0 0 2
+plant POSCO 5B 24 0 0 0 0 0 0 0 0 2
+plant POSCO 5U 24 0 0 0 0 0 0 0 0 2
+plant POSCO 5G 24 0 0 0 0 0 0 0 0 2
+plant Tension Steel 4B 12 12 11 0 0 0 1 0 0 0
+plant Tension Steel 4U 12 12 11 0 0 0 1 0 0 0
+plant Tension Steel 4G 12 12 11 0 0 0 1 0 0 0
+plant Tension Steel 5B 12 12 11 0 0 0 1 0 0 0
+plant Tension Steel 5U 12 12 11 0 0 0 1 0 0 0
+plant Tension Steel 5G 12 12 11 0 0 0 1 0 0 0
+plant Weifang Special Steel 4B 4 0 0 0 0 0 0 0 0 1
+plant Weifang Special Steel 4U 4 0 0 0 0 0 0 0 0 1
+plant Weifang Special Steel 4G 4 0 0 0 0 0 0 0 0 1
+plant Weifang Special Steel 5B 4 0 0 0 0 0 0 0 0 1
+plant Weifang Special Steel 5U 4 0 0 0 0 0 0 0 0 1
+plant Weifang Special Steel 5G 4 0 0 0 0 0 0 0 0 1
+page 2-169 4B=12 11 9 2 0 0 0 0 0 0 4U=12 11 11 0 0 0 0 0 0 0 4G=12 11 11 0 0 0 0 0 0 0 5B=12 11 9 2 0 0 0 0 0 0 5U=12 11 11 0 0 0 0 0 0 0 5G=12 11 11 0 0 0 0 0 0 0
+page 2-170 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 2-171 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 2-172 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 2-173 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 2-231 4B=10 10 9 0 0 0 1 0 0 0 4U=10 10 9 0 0 0 1 0 0 0 4G=10 10 9 0 0 0 1 0 0 0 5B=10 10 9 0 0 0 1 0 0 0 5U=10 10 9 0 0 0 1 0 0 0 5G=10 10 9 0 0 0 1 0 0 0
+page 2-233 4B=2 2 2 0 0 0 0 0 0 0 4U=2 2 2 0 0 0 0 0 0 0 4G=2 2 2 0 0 0 0 0 0 0 5B=2 2 2 0 0 0 0 0 0 0 5U=2 2 2 0 0 0 0 0 0 0 5G=2 2 2 0 0 0 0 0 0 0
+page 63-1 4B=4 0 0 0 0 0 0 0 0 1 4U=4 0 0 0 0 0 0 0 0 1 4G=4 0 0 0 0 0 0 0 0 1 5B=4 0 0 0 0 0 0 0 0 1 5U=4 0 0 0 0 0 0 0 0 1 5G=4 0 0 0 0 0 0 0 0 1
+page 98-1 4B=4 0 0 0 0 0 0 0 0 1 4U=4 0 0 0 0 0 0 0 0 1 4G=4 0 0 0 0 0 0 0 0 1 5B=4 0 0 0 0 0 0 0 0 1 5U=4 0 0 0 0 0 0 0 0 1 5G=4 0 0 0 0 0 0 0 0 1
+page 99-1 4B=2 0 0 0 0 0 0 0 0 1 4U=2 0 0 0 0 0 0 0 0 1 4G=2 0 0 0 0 0 0 0 0 1 5B=2 0 0 0 0 0 0 0 0 1 5U=2 0 0 0 0 0 0 0 0 1 5G=2 0 0 0 0 0 0 0 0 1
+page 65-15 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 65-18 4B=12 0 0 0 0 0 0 0 0 1 4U=12 0 0 0 0 0 0 0 0 1 4G=12 0 0 0 0 0 0 0 0 1 5B=12 0 0 0 0 0 0 0 0 1 5U=12 0 0 0 0 0 0 0 0 1 5G=12 0 0 0 0 0 0 0 0 1
+page 66-11 4B=4 0 0 0 0 0 0 0 0 1 4U=4 0 0 0 0 0 0 0 0 1 4G=4 0 0 0 0 0 0 0 0 1 5B=4 0 0 0 0 0 0 0 0 1 5U=4 0 0 0 0 0 0 0 0 1 5G=4 0 0 0 0 0 0 0 0 1
+page 67-10 4B=10 0 0 0 0 0 0 0 0 1 4U=10 0 0 0 0 0 0 0 0 1 4G=10 0 0 0 0 0 0 0 0 1 5B=10 0 0 0 0 0 0 0 0 1 5U=10 0 0 0 0 0 0 0 0 1 5G=10 0 0 0 0 0 0 0 0 1
+page 95-101 4B=20 20 16 0 0 0 4 0 0 0 4U=20 20 16 0 0 0 4 0 0 0 4G=20 20 16 0 0 0 4 0 0 0 5B=20 20 16 0 0 0 4 0 0 0 5U=20 20 16 0 0 0 4 0 0 0 5G=20 20 16 0 0 0 4 0 0 0
+page 95-102 4B=20 17 8 3 3 0 2 4 0 0 4U=20 17 11 0 0 0 6 0 0 0 4G=20 17 11 0 0 0 6 0 0 0 5B=20 17 8 3 3 0 2 4 0 0 5U=20 17 11 0 0 0 6 0 0 0 5G=20 17 11 0 0 0 6 0 0 0
+page 95-103 4B=20 23 2 14 9 0 0 1 6 0 4U=20 23 16 0 0 0 1 0 6 0 4G=20 23 16 0 0 0 1 0 6 0 5B=20 23 2 14 9 0 0 1 6 0 5U=20 23 16 0 0 0 1 0 6 0 5G=20 23 16 0 0 0 1 0 6 0
+page 95-104 4B=20 26 16 0 0 0 3 0 7 0 4U=20 26 16 0 0 0 3 0 7 0 4G=20 26 16 0 0 0 3 0 7 0 5B=20 26 16 0 0 0 3 0 7 0 5U=20 26 16 0 0 0 3 0 7 0 5G=20 26 16 0 0 0 3 0 7 0
+page 95-105 4B=4 3 2 0 0 0 1 0 0 0 4U=4 3 2 0 0 0 1 0 0 0 4G=4 3 2 0 0 0 1 0 0 0 5B=4 3 2 0 0 0 1 0 0 0 5U=4 3 2 0 0 0 1 0 0 0 5G=4 3 2 0 0 0 1 0 0 0
+page 95-106 4B=4 3 2 1 1 0 0 0 0 0 4U=4 3 3 0 0 0 0 0 0 0 4G=4 3 3 0 0 0 0 0 0 0 5B=4 3 2 1 1 0 0 0 0 0 5U=4 3 3 0 0 0 0 0 0 0 5G=4 3 3 0 0 0 0 0 0 0
+page 95-107 4B=20 21 13 5 4 0 1 0 2 0 4U=20 21 18 0 0 0 1 0 2 0 4G=20 21 18 0 0 0 1 0 2 0 5B=20 21 13 5 4 0 1 0 2 0 5U=20 21 18 0 0 0 1 0 2 0 5G=20 21 18 0 0 0 1 0 2 0
+page 95-108 4B=20 20 8 5 3 0 0 0 7 0 4U=20 20 13 0 0 0 0 0 7 0 4G=20 20 13 0 0 0 0 0 7 0 5B=20 20 8 5 3 0 0 0 7 0 5U=20 20 13 0 0 0 0 0 7 0 5G=20 20 13 0 0 0 0 0 7 0
+page 95-109 4B=20 27 19 0 0 0 1 0 7 0 4U=20 27 19 0 0 0 1 0 7 0 4G=20 27 19 0 0 0 1 0 7 0 5B=20 27 19 0 0 0 1 0 7 0 5U=20 27 19 0 0 0 1 0 7 0 5G=20 27 19 0 0 0 1 0 7 0
+page 95-110 4B=10 10 10 0 0 0 0 0 0 0 4U=10 10 10 0 0 0 0 0 0 0 4G=10 10 10 0 0 0 0 0 0 0 5B=10 10 10 0 0 0 0 0 0 0 5U=10 10 10 0 0 0 0 0 0 0 5G=10 10 10 0 0 0 0 0 0 0

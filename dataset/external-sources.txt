@@ -1,0 +1,3 @@
+201.pdf 27 62ef8a6dbf111a2474db940afb08cc7fa9ee3dd22527c628e661ac601613e0e6 https://raw.githubusercontent.com/GoSmarter-ai/mtc-extraction-benchmark/2830738cfeaf7379c756b099ef72c3008acc1436/data/raw/Yazici/Scanned_05-03-2026-100305.pdf
+202.pdf 32 a46be8378b37e9ac3695060d1a35cfda6b6ef5fd518f4097699c87575da7113b https://raw.githubusercontent.com/GoSmarter-ai/mtc-extraction-benchmark/2830738cfeaf7379c756b099ef72c3008acc1436/data/raw/Yazici/Scanned_05-03-2026-100432.pdf
+203.pdf 4 fc8082d180b435759acb784c1792b57b3bd336787f02f6cec885b4a979946bd2 https://raw.githubusercontent.com/GoSmarter-ai/mtc-extraction-benchmark/2830738cfeaf7379c756b099ef72c3008acc1436/data/raw/diler/diler-07-07-2025-rerun-41-44.pdf

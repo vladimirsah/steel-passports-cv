@@ -54,3 +54,6 @@ print('Verified third experiment, 26 new pages, regression on 184 pages and expl
 run('auto/fourth_stats.py','auto/fourth/report.txt')
 print('Verified fourth experiment, 22 pages, heat and specimen IDs, reannotation and sensitivity.')
 print(subprocess.check_output([sys.executable,'dataset/export.py','--check'],text=True).strip())
+run('auto/fifth_stats.py','auto/fifth/report.txt')
+run('auto/fifth_sensitivity.py','auto/fifth/sensitivity.txt')
+print('Verified fifth series, both versions, leave-one-manufacturer-out and box sensitivity.')

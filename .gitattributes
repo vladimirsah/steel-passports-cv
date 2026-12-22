@@ -1,3 +1,11 @@
 * text=auto eol=lf
 *.png binary
 *.pdf binary
+
+# Python csv.writer outputs CRLF for these generated tables.
+auto/scores.csv text eol=crlf
+auto/test/scores.csv text eol=crlf
+cells.csv text eol=crlf
+paired.csv text eol=crlf
+series2/mixed/paired.csv text eol=crlf
+series2/paired.csv text eol=crlf
